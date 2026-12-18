@@ -7,6 +7,8 @@ Odborný komentár k slovenskému zákonu, ktorý preberá rámcové rozhodnutie
 - **Zdroj:** [slov-lex.sk — znenie 20230601](https://static.slov-lex.sk/static/SK/ZZ/2011/183/20230601.html), [PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/2011/183/ZZ_2011_183_20230601.pdf).
 - **Budúce znenia:** ku dňu spracovania (18. 12. 2026) Slov-Lex neeviduje žiadne budúce znenie; komentované znenie je posledným zo štyroch evidovaných znení.
 
+> **Upozornenie:** Podľa Slov-Lexu bol predpis zrušený zákonom č. 167/2026 Z. z.; komentované znenie je účinné do 31. 12. 2027. Po tomto dni komentár zachytáva už len predchádzajúci právny stav.
+
 ## Obsah
 
 Pozri [INDEX.md](INDEX.md) — prehľad kapitol. Systematika zákona a členenie komentára sú opísané v [00-uvod.md](00-uvod.md).

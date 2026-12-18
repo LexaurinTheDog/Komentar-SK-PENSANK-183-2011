@@ -1,5 +1,7 @@
 # Komentár k zákonu č. 183/2011 Z. z. o uznávaní a výkone rozhodnutí o peňažnej sankcii v Európskej únii a o zmene a doplnení niektorých zákonov
 
+> **Upozornenie:** Podľa Slov-Lexu bol predpis zrušený zákonom č. 167/2026 Z. z.; komentované znenie je účinné do 31. 12. 2027. Po tomto dni komentár zachytáva už len predchádzajúci právny stav.
+
 > **Téma:** Zákon č. 183/2011 Z. z. preberá do slovenského práva rámcové rozhodnutie Rady 2005/214/SVV o uplatňovaní zásady vzájomného uznávania na peňažné sankcie (§ 24, príloha č. 2). Umožňuje, aby sa peňažný trest, pokuta, náhrada škody priznaná v trestnom konaní, trovy konania alebo suma na všeobecne prospešné účely uložené v jednom členskom štáte vykonali v inom členskom štáte, kde má povinný obvyklý pobyt, sídlo, majetok alebo príjem. Základom je štandardizované osvedčenie (príloha č. 1), obmedzená kontrola obojstrannej trestnosti (§ 3) a uzavretý katalóg dôvodov odmietnutia (§ 12). Zákon upravuje oba smery spolupráce – Slovenskú republiku ako štát pôvodu (§ 6 až § 8) aj ako vykonávajúci štát (§ 9 až § 15).
 
 ## Základné údaje
