@@ -48,6 +48,12 @@ Paragraf 17 upravuje **jazykový režim** konania. Vychádza z toho, že preklad
 
 Príklad: Z členského štátu príde osvedčenie v jeho úradnom jazyku bez slovenského prekladu a rozhodnutie v rovnakom jazyku. Ministerstvo vyzve na predloženie slovenského prekladu osvedčenia; preklad rozhodnutia vyžadovať nemôže.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Urto/4/2016](https://www.nsud.sk/data/att/710/654688.07ac23.pdf) — 5. 10. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Urto-4-2016.md)
+  > „Z citovaných zákonných ustanovení vyplýva, že základný podklad pre uznanie a výkon rozhodnutia o peňažnej sankcie tvoria údaje uvedené justičným orgánom štátu pôvodu v osvedčení, ktoré musí byť (na rozdiel od ostatných písomností) v zásade vyhotovené v slovenskom jazyku. Súd pritom môže pri overovaní podmienok uznania a výkonu rozhodnutia vychádzať aj z vlastných zistení, nie je však oprávnený takto získanými poznatkami dopĺňať alebo dokonca meniť údaje uvedené v osvedčení.“
+  *Poznámka:* Rozhodnutie označuje citované pravidlá ako § 17 ods. 3 a 4; v aktuálnom znení ide o § 17 ods. 2 a 4.
+
 ### § 18 — Výnos z výkonu rozhodnutia o peňažnej sankcii
 
 **Znenie predpisu:**
@@ -66,6 +72,11 @@ Paragraf 18 rieši, **komu pripadá výnos** z výkonu rozhodnutia o peňažnej 
 
 Príklad: Slovenský súd uzná rozhodnutie, ktorým súd štátu pôvodu priznal poškodenému náhradu škody. Súd navrhne ministerstvu dohodu so štátom pôvodu, aby vymožená suma nebola príjmom Slovenskej republiky, ale bola poukázaná na plnenie nároku poškodeného.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Urto/5/2016](https://www.nsud.sk/data/att/5b9/590926.f69bbc.pdf) — 4. 10. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Urto-5-2016.md)
+  > „Krajský súd pri uznaní a výkone peňažnej sankcie uloženej rozsudkom cudzieho súdu nepostupoval dôsledne ani podľa § 13 ods. 1-5 zák. č. 183/2011 Z. z., keď nerozhodol podľa Trestného zákona č. 300/2005 Z. z. o uložení peňažného trestu aj podľa §§ 56 ods. 1 a 57 ods. 2, že vymožená suma pripadá slovenskému štátu (§ 18 ods. 1, 2 zák. č. 183/2011 Z. z.).“
+
 ### § 19 — Prepočet meny
 
 **Znenie predpisu:**
@@ -79,6 +90,11 @@ Paragraf 19 upravuje **prepočet meny**, ak je peňažná sankcia uložená v in
 Prepočet má význam najmä pre bagateľnú hranicu 70 eur podľa § 12 ods. 1 písm. g), pre rozhodnutie o uznaní a výkone v nezmenenej výške (§ 13 ods. 3) a pre výpočet zostávajúcej sumy pri čiastočnej úhrade (§ 14 ods. 1).
 
 Príklad: Sankcia uložená v cudzej mene zodpovedá ku dňu vydania rozhodnutia podľa referenčného kurzu sume 69,998 eura. Po zaokrúhlení nadol je to 69,99 eura, teda menej ako 70 eur, a súd uznanie odmietne podľa § 12 ods. 1 písm. g).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Urto/6/2019](https://www.nsud.sk/data/att/cfd/639255.1e2795.pdf) — 14. 1. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Urto-6-2019.md)
+  > „Keďže povinnému bola uložená peňažná sankcia v cudzej mene - anglickej libre (GBP), odvolací súd v zmysle § 19 zákona č. 183/2011 Z. z. vykonal kontrolu správnosti prepočtu, ku ktorému dospel prvostupňový súd v napadnutom rozsudku a zistil, že ani tomu nemá čo vytknúť.“
 
 ### § 20 — Náklady
 

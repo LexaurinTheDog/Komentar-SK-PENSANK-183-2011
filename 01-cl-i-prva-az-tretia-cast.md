@@ -182,6 +182,13 @@ Paragraf 3 upravuje vzťah k **požiadavke obojstrannej trestnosti**, teda k ot�
 
 Príklad: Správny orgán členského štátu uloží slovenskému vodičovi pokutu za prekročenie povolenej rýchlosti a v osvedčení skutok označí ako porušenie pravidiel cestnej premávky. Slovenský súd nebude skúmať, či by rovnaké konanie bolo trestné podľa slovenského práva, a posúdi len ostatné podmienky a dôvody odmietnutia podľa § 4 a § 12.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Urto/1/2020](https://www.nsud.sk/data/att/1d6/514248.31efa4.pdf) — 7. 4. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Urto-1-2020.md)
+  > „Avšak, ak pokuta je uložená za konanie majúce povahu trestného činu (takúto povahu má pritom aj konanie, ktoré podľa právneho poriadku Slovenskej republiky síce nie je trestným činom, avšak ide o konanie priradené k jednej z kategórií podľa § 3 ods. 3 alebo 5 zákona č. 183/2011 Z.z., pri ktorom sa obojstranná trestnosť neskúma) súdom štátu pôvodu, ide v podstate o trest za trestný čin. V Slovenskej republike sa podľa príslušných ustanovení zákona č. 183/2011 Z.z. po uznaní cudzozemského rozhodnutia aj rozhodnutie o uložení pokuty za trestný čin vykonáva v rámci trestného konania.“
+- *NS SR* [4Urto/5/2016](https://www.nsud.sk/data/att/5b9/590926.f69bbc.pdf) — 4. 10. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Urto-5-2016.md)
+  > „Rozsudok Okresného súdu Maribor vo vzťahu k skutku v bode 2) nemožno uznať a vykonať z dôvodu, že držba plynovej pištole nie je na našom území trestným činom. V osvedčení o vydaní rozhodnutia o peňažnej sankcii nie je tento skutok priradený do kategórie trestných činov uvedených v § 3 ods. 3 zák. č. 183/2011 Z. z.“
+
 ### § 4
 
 **Znenie predpisu:**
@@ -196,6 +203,17 @@ Kritérium **obvyklého pobytu** je faktické a nezhoduje sa s trvalým pobytom 
 
 Ak väzba podľa § 4 chýba, nie je založená právomoc slovenských súdov; ministerstvo v takom prípade vráti vec justičnému orgánu štátu pôvodu bez vybavenia (§ 10 ods. 2 posledná veta). Súd pri overovaní tejto podmienky vychádza z údajov v osvedčení, prípadne z dodatočných informácií (§ 5).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Urto/8/2018](https://www.nsud.sk/data/att/666/533381.c59a79.pdf) — 5. 12. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Urto-8-2018.md)
+  > „Platný a účinný zák. č. 183/2011 Z. z. neukladá povinnosť a ani neposkytuje priestor súdu neuznať rozhodnutie o uznaní a výkone peňažnej sankcie len z toho dôvodu, že povinný ju podľa jeho tvrdenia nemá z čoho aktuálne zaplatiť. Podmienkou pre uznanie a výkon peňažnej sankcie je síce aj splnenie jednej z alternatívnych podmienok uvedenej v § 4 zák. č. 183/2011 Z. z. („ak povinný má na území Slovenskej republiky bydlisko, sídlo, majetok alebo príjem“), táto podmienka, a to podmienka bydliska odsúdeného na území Slovenskej republiky, bola splnená. Krajský súd preto správne neskúmal príjem alebo majetok povinného a nebolo jeho povinnosťou skúmať majetkové a zárobkové pomery povinného.“
+  *Poznámka:* Rozhodnutie vychádza zo znenia, ktoré namiesto „obvyklého pobytu“ uvádzalo „bydlisko“.
+- *NS SR* [2Urto/4/2016](https://www.nsud.sk/data/att/710/654688.07ac23.pdf) — 5. 10. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Urto-4-2016.md)
+  > „Z obsahu predloženého spisu ďalej vyplýva, že osoba uvedená v osvedčení nemá na území Slovenskej republiky evidovaný žiaden pobyt, pričom podľa osvedčenia dôvodom zaslania rozhodnutia je iba zvyčajný pobyt povinného v Slovenskej republike. Na uznanie a výkon rozhodnutia o peňažnej sankcii voči osobe uvedenej v osvedčení tak nie je daná právomoc slovenských súdov v zmysle § 4 zák. č. 183/2011 Z. z. a teda bolo namieste vec postupom podľa § 10 ods. 2 tohto zákona prostredníctvom ministerstva spravodlivosti bez vybavenia vrátiť justičnému orgánu štátu pôvodu.“
+  >
+  > „V žiadnom prípade nebol oprávnený nahradiť údaje v osvedčení svojimi poznatkami o mene, priezvisku a dátume narodenia povinného.“
+  *Poznámka:* Rozhodnutie vychádza zo znenia, ktoré namiesto „obvyklého pobytu“ uvádzalo „bydlisko“.
+
 ### § 5
 
 **Znenie predpisu:**
@@ -209,6 +227,11 @@ Paragraf 5 určuje **skutkový podklad**, z ktorého súd vychádza pri overovan
 Ak údaje v osvedčení nepostačujú, súd môže vychádzať aj z **dodatočných informácií** od justičného orgánu štátu pôvodu. Zákon uvádza dva podnety: žiadosť súdu a „vlastné zistenie“. Formulácia je viacznačná; rozumný výklad je, že justičný orgán štátu pôvodu môže dodatočné informácie poskytnúť aj bez výzvy, ak sám zistí, že sú pre konanie významné (napríklad zmena adresy povinného alebo čiastočná úhrada). Paragraf 5 tak zapadá do systému komunikačných ustanovení zákona – § 12 ods. 3 (stanovisko pred odmietnutím), § 14 ods. 1 (stanovisko pri úhrade v inom štáte) a § 16 (priamy styk súdov).
 
 Príklad: Z osvedčenia nie je zrejmé, či má povinný na Slovensku majetok. Súd požiada justičný orgán štátu pôvodu o doplnenie údajov, z ktorých vyplynie, že povinný je zamestnaný u slovenského zamestnávateľa; podmienka príjmu podľa § 4 je tým splnená.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Urto/5/2016](https://www.nsud.sk/data/att/5b9/590926.f69bbc.pdf) — 4. 10. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Urto-5-2016.md)
+  > „Osvedčenie o vydaní rozhodnutia o peňažnej sankcii je aj neúplné a neobsahuje všetky údaje potrebné na vydanie rozhodnutia o uznaní a výkone, keďže neobsahuje údaje o tom, že pokutu i náhradu trov konania povinný zaplatil v plnej výške. Zaplatenie pokuty i trov konania povinným … si najvyšší súd overil postupom v zmysle § 5 zák. č. 183/2011 Z. z. prostredníctvom kompetentnej štátnej zamestnankyne Ministerstva spravodlivosti Slovenskej republiky … ktorá túto okolnosť zistila na podklade písomnej komunikácie s Ministerstvom spravodlivosti Slovinskej republiky.“
 
 #### DRUHÁ ČASŤ — POSTUP SLOVENSKÝCH ORGÁNOV AKO ORGÁNOV ŠTÁTU PÔVODU
 
@@ -310,6 +333,11 @@ Treba si všimnúť, že kritérium miestnej príslušnosti (trvalý pobyt, síd
 
 **Odsek 5** rieši **priame doručenie** súdu. Ak ho dostane príslušný súd, informuje ministerstvo a zašle mu kópiu osvedčenia a rozhodnutia; vo veci ďalej koná. Ak ho dostane nepríslušný súd, **postúpi vec ministerstvu** (nie priamo príslušnému súdu) a informuje o tom justičný orgán štátu pôvodu. Ministerstvo tak má prehľad o všetkých veciach a môže plniť úlohy podľa § 10 a § 22.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Urto/6/2019](https://www.nsud.sk/data/att/cfd/639255.1e2795.pdf) — 14. 1. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Urto-6-2019.md)
+  > „Pokiaľ ide o argumentáciu povinného obsiahnutú v podanom odvolaní, k tej najvyšší súd nad rámec vlastnej prieskumnej povinnosti uvádza, že k eventuálnemu rozhodovaniu o povolení či nepovolení splátok vo vzťahu k peňažnej sankcii, ktorá má byť vykonaná, možno pristúpiť až v ďalšom štádiu tohto uznávacieho konania … ktorý v zmysle § 13 ods. 5 zákona č. 183/2011 Z. z. nastáva okamihom právoplatnosti aktuálne preskúmavaného rozhodnutia, t. j. momentom vydania predmetného rozhodnutia najvyšším súdom. O týchto prípadných žiadostiach povinného je v súlade s § 9 ods. 4 zákona č. 183/2011 Z. z. príslušný na rozhodovanie opäť Krajský súd v Prešove.“
+
 ### § 10 — Postup ministerstva
 
 **Znenie predpisu:**
@@ -367,6 +395,11 @@ Paragraf 11 upravuje **formu a priebeh rozhodovania súdu** o uznaní a výkone.
 **Odsek 6** priznáva odvolaniu aj sťažnosti **odkladný účinok**. Výzva na zaplatenie podľa § 13 ods. 5 preto prichádza do úvahy až po právoplatnosti.
 
 Príklad: Vodič s trvalým pobytom v Košiciach dostane z iného členského štátu pokutu za parkovanie, uloženú správnym orgánom. O uznaní rozhodne vyšší súdny úradník Mestského súdu Bratislava I uznesením bez zasadnutia; vodič môže podať sťažnosť, o ktorej definitívne rozhodne sudca.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Urto/8/2017](https://www.nsud.sk/data/att/05b/561671.49f327.pdf) — 15. 11. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Urto-8-2017.md)
+  > „Zákon č. 183/2011 Z.z. nemá špeciálne ustanovenie o tom, aký súd rozhoduje o odvolaní a akým spôsobom. Preto je potrebné postupovať podľa ustanovení platného a účinného Trestného poriadku, a to prípadne aj za použitia analógie.“
 
 ### § 12 — Dôvody odmietnutia
 
@@ -437,6 +470,15 @@ Paragraf 12 obsahuje **taxatívny katalóg dôvodov odmietnutia** uznania a výk
 
 Príklad: Z osvedčenia vyplýva, že povinný sa nezúčastnil konania a osvedčenie neuvádza žiadnu z okolností podľa odseku 2 písm. d) bodov 1 až 3. Súd požiada justičný orgán štátu pôvodu o stanovisko; ak ten doloží, že povinný bol včas predvolaný a poučený, dôvod odmietnutia odpadá.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Urto/1/2020](https://www.nsud.sk/data/att/1d6/514248.31efa4.pdf) — 7. 4. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Urto-1-2020.md)
+  > „K odvolacím námietkam prokurátora sa žiada uviesť, že rozhodnutie doručené štátom pôvodu má síce inú formu ako rozhodnutia vydávané slovenskými súdmi podľa Trestného poriadku, avšak súdna prax takéto cudzozemské rozhodnutia akceptuje a v prípade splnenia podmienok požadovaných zákonom č. 183/2011 Z.z. ich súdy Slovenskej republiky uznávajú a vykonávajú.“
+  >
+  > „Zo zákona č. 183/2011 Z. z., a to najmä jeho ustanovenia §-u 12, podľa názoru najvyššieho súdu, dôvod odmietnutia uznania a výkonu rozhodnutia o peňažnej sankcii založený na skutočnosti, že dotknuté rozhodnutie bolo vydané v jednoinštančnom konaní, nevyplýva.“
+- *NS SR* [2Urto/4/2019](https://www.nsud.sk/data/att/2c6/517244.753f50.pdf) — 18. 12. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Urto-4-2019.md)
+  > „Keďže však justičný orgán štátu pôvodu aj napriek urgencii na žiadosť najvyššieho súdu nijakým spôsobom nereagoval a dodatočné informácie mu neposkytol, najvyšší súd musel konštatovať, že v tomto prípade existuje dôvod na odmietnutie uznania a výkonu rozhodnutia podľa § 12 ods. 2 písm. d) zákona č. 183/2011 Z. z.“
+
 #### Uznanie a výkon
 
 ### § 13
@@ -475,6 +517,17 @@ Paragraf 13 upravuje **obsah rozhodnutia o uznaní a výkone** a nadväzujúci v
 
 Príklad: Súd štátu pôvodu uložil peňažný trest a v osvedčení pripustil náhradný trest do 30 dní. Krajský súd uzná rozhodnutie, uloží peňažný trest v nezmenenej výške a náhradný trest najviac v rozsahu, ktorý pripúšťa osvedčenie aj Trestný zákon. Po právoplatnosti vyzve povinného na zaplatenie do 15 dní.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Urto/8/2018](https://www.nsud.sk/data/att/666/533381.c59a79.pdf) — 5. 12. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Urto-8-2018.md)
+  > „Platný a účinný zák. č. 183/2011 Z. z. neukladá povinnosť a ani neposkytuje priestor súdu neuznať rozhodnutie o uznaní a výkone peňažnej sankcie len z toho dôvodu, že povinný ju podľa jeho tvrdenia nemá z čoho aktuálne zaplatiť.“
+  >
+  > „V tejto súvislosti odvolací súd udáva, že podľa § 13 ods. 6 zák. č. 183/2011 Z. z. uznaný nárok vyplývajúci z osvedčenia s pripojeným rozhodnutím o peňažnej sankcii je súdnou pohľadávkou podľa zák. č. 65/2001 Z. z. o správe a vymáhaní súdnych pohľadávok v znení neskorších predpisov.“
+  >
+  > „K uvedenému treba zároveň dodať, že odloženie povinnosti zaplatiť peňažnú sankciu, resp. povolenie na jej splácanie a otázky s tým súvisiace sú otázky pre ďalšie vykonávacie konanie.“
+- *NS SR* [4Urto/5/2016](https://www.nsud.sk/data/att/5b9/590926.f69bbc.pdf) — 4. 10. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Urto-5-2016.md)
+  > „Pri uznaní a výkone peňažnej sankcie uloženej cudzím súdom je potrebné okrem iného vo výroku presne uviesť výšku a druh peňažnej sankcie podľa Trestného zákona Slovenskej republiky. Táto povinnosť vyplýva z § 13 ods. 1, 2 s poukazom na § 2 písm. b) bod 1/ zák. č. 183/2011 Z. z. Okrem toho vo výroku musí byť uvedená aj skutková veta, aby bolo zrejmé, kde a akým spôsobom bol skutok spáchaný (§ 3 ods. 1, 2, 3 písm. aj), písm. ak), 4 zák. č. 183/2011 Z. z.). Ak sa tak nestane, ide o neúplný výrok o treste.“
+
 ### § 14
 
 **Znenie predpisu:**
@@ -494,6 +547,15 @@ Paragraf 14 upravuje okolnosti, ktoré po uznaní (alebo počas konania) **vylu�
 Príslušným súdom je súd podľa § 9 ods. 2 alebo 3, ktorý rozhoduje o všetkých ďalších otázkach vykonávacieho konania (§ 9 ods. 4).
 
 Príklad: Po uznaní pokuty povinný predloží doklad, že polovicu sumy už zaplatil priamo orgánu štátu pôvodu. Súd si vyžiada stanovisko štátu pôvodu a po jeho potvrdení rozhodne o výkone len zostávajúcej polovice.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Urto/9/2019](https://www.nsud.sk/data/att/26e/639332.868058.pdf) — 8. 11. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Urto-9-2019.md)
+  > „Vzhľadom na uvedenú argumentáciu odvolateľa a vychádzajúc z § 14 ods. 1 zákona č. 183/2011 Z. z. o uznávaní a výkone rozhodnutí o peňažnej sankcii v Európskej únii a o zmene a doplnení niektorých zákonov, je odvolací súd pred svojím rozhodnutím o podanom odvolaní povinný požiadať o stanovisko justičný orgán štátu pôvodu“
+- *NS SR* [5Urtos/1/2018](https://www.nsud.sk/data/att/e80/685482.b84beb.pdf) — 15. 2. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Urtos-1-2018.md)
+  > „Nejde teda len o vydanie opatrenia, ktorým súd organizačno-technicky upraví spôsob výkonu rozhodnutia tak, že ho vlastne nevykoná (§ 10 ods. 19 Tr. por.). Takéto opatrenie by ani nebolo spôsobilé privodiť zastavenie konania, keďže v prípade uloženého peňažného trestu ide podľa § 13 ods. 6 zákona č. 183/2011 Z. z. o súdnu pohľadávku a jej správcom je Justičná pokladnica, ktorá nútený výkon rozhodnutia môže zastaviť len zo zákonných dôvodov“
+  >
+  > „Na podklade týchto úvah dospel sťažnostný súd k záveru, že napadnuté uznesenie je nezákonné, a preto ho podľa § 194 ods. 1 písm. a) Tr. por. zrušil a sám vo veci rozhodol tak, že podľa § 14 ods. 2 zákona č. 183/2011 Z. z. sa krajským súdom uložený peňažný trest nevykoná.“
 
 ### § 15 — Informačná povinnosť
 

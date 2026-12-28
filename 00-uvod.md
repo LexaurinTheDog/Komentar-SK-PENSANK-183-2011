@@ -40,7 +40,7 @@ Spolu 31 jednotiek v 3 kapitolách. Ku každej jednotke je pripojené jej doslov
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a overené kontrolným súčtom SHA-256. Poznámky pod čiarou sú uvedené tak, ako ich obsahuje zdroj; v komentovanom znení sa číslo poznámky [5] nevyskytuje a číslo [6] je použité dvakrát (§ 13 ods. 5 a 6). Výklad vychádza zo samotného textu zákona, z predpisov, na ktoré zákon odkazuje, a z aktov Európskej únie uvedených v prílohe č. 2, bez použitia komerčných právnych databáz. Komentár sa vzťahuje na znenie účinné od 1. 6. 2023; prechodné ustanovenie § 26 naznačuje zmeny účinné od 1. januára 2020, ktorých obsah sa nad rámec komentovaného znenia nevykladá. **Judikatúra nie je súčasťou tejto verzie.**
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a overené kontrolným súčtom SHA-256. Poznámky pod čiarou sú uvedené tak, ako ich obsahuje zdroj; v komentovanom znení sa číslo poznámky [5] nevyskytuje a číslo [6] je použité dvakrát (§ 13 ods. 5 a 6). Výklad vychádza zo samotného textu zákona, z predpisov, na ktoré zákon odkazuje, a z aktov Európskej únie uvedených v prílohe č. 2, bez použitia komerčných právnych databáz. Komentár sa vzťahuje na znenie účinné od 1. 6. 2023; prechodné ustanovenie § 26 naznačuje zmeny účinné od 1. januára 2020, ktorých obsah sa nad rámec komentovaného znenia nevykladá. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md).**
 
 ## Licencia a výhrada
 
