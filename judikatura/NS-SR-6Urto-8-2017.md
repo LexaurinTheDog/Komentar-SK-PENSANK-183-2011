@@ -6,7 +6,7 @@
 | Spisová značka | 6Urto/8/2017 |
 | ECLI | ECLI:SK:NSSR:2017:7017200769.1 |
 | Dátum rozhodnutia | 15. 11. 2017 |
-| Forma | rozsudok |
+| Forma | uznesenie |
 | Plný text | [nsud.sk](https://www.nsud.sk/data/att/05b/561671.49f327.pdf) |
 | Znenie predpisu ku dňu rozhodnutia | [Slov-Lex](https://static.slov-lex.sk/static/SK/ZZ/2011/183/20160701.html#paragraf-11) |
 

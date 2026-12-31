@@ -146,6 +146,10 @@ Paragraf 22 vymedzuje úlohy **ministerstva** mimo prijímania a odovzdávania p
 
 Paragraf 23 zakladá **subsidiárne použitie Trestného poriadku** na konanie podľa tohto zákona. Zákon č. 183/2011 Z. z. upravuje len osobitosti; všetko, čo sám neupravuje – napríklad lehoty na podanie odvolania a sťažnosti, doručovanie, priebeh neverejného zasadnutia či rozhodovanie odvolacieho súdu – sa spravuje Trestným poriadkom. Platí to aj v konaní o rozhodnutiach cudzích správnych orgánov pred Mestským súdom Bratislava I (§ 9 ods. 3), hoci ide o veci správnej povahy. Na Trestný poriadok odkazuje zákon aj výslovne v poznámke [4] k § 12 ods. 1 písm. e).
 
+**Postup pri oneskorenom odvolaní.** Pri uznaní holandského peňažného trestu vychádzal súd z § 11 ods. 5 tohto zákona pri určení osoby oprávnenej na odvolanie. Lehotu posúdil podľa § 309 ods. 1 Trestného poriadku. Vo výroku spojil § 518 ods. 4 Trestného poriadku s analogickým použitím § 316 ods. 1, pretože dôvodom zamietnutia bolo oneskorenie podania.
+
+*NS SR, uznesenie zo dňa 15. 4. 2021, [5Urto/4/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=122602), ECLI:SK:NSSR:2021:1019200375.1.*
+
 ### § 24
 
 **Znenie predpisu:**
