@@ -40,7 +40,7 @@ Vyťažených bolo 16 judikatúrnych téz z 9 miestnych rozhodnutí.
 
 ### [§ 11 — Rozhodnutie súdu](01-cl-i-prva-az-tretia-cast.md)
 
-- *NS SR* [6Urto/8/2017](judikatura/NS-SR-6Urto-8-2017.md) ([plný text](https://www.nsud.sk/data/att/05b/561671.49f327.pdf)) — 15. 11. 2017, rozsudok, citovaná pasáž
+- *NS SR* [6Urto/8/2017](judikatura/NS-SR-6Urto-8-2017.md) ([plný text](https://www.nsud.sk/data/att/05b/561671.49f327.pdf)) — 15. 11. 2017, uznesenie, citovaná pasáž
   > „Zákon č. 183/2011 Z.z. nemá špeciálne ustanovenie o tom, aký súd rozhoduje o odvolaní a akým spôsobom. Preto je potrebné postupovať podľa ustanovení platného a účinného Trestného poriadku, a to prípadne aj za použitia analógie.“
 
 ### [§ 12 — Dôvody odmietnutia](01-cl-i-prva-az-tretia-cast.md)
@@ -67,7 +67,7 @@ Vyťažených bolo 16 judikatúrnych téz z 9 miestnych rozhodnutí.
 
 - *NS SR* [2Urto/9/2019](judikatura/NS-SR-2Urto-9-2019.md) ([plný text](https://www.nsud.sk/data/att/26e/639332.868058.pdf)) — 8. 11. 2019, uznesenie, citovaná pasáž
   > „Vzhľadom na uvedenú argumentáciu odvolateľa a vychádzajúc z § 14 ods. 1 zákona č. 183/2011 Z. z. o uznávaní a výkone rozhodnutí o peňažnej sankcii v Európskej únii a o zmene a doplnení niektorých zákonov, je odvolací súd pred svojím rozhodnutím o podanom odvolaní povinný požiadať o stanovisko justičný orgán štátu pôvodu“
-- *NS SR* [5Urtos/1/2018](judikatura/NS-SR-5Urtos-1-2018.md) ([plný text](https://www.nsud.sk/data/att/e80/685482.b84beb.pdf)) — 15. 2. 2018, rozsudok, citovaná pasáž
+- *NS SR* [5Urtos/1/2018](judikatura/NS-SR-5Urtos-1-2018.md) ([plný text](https://www.nsud.sk/data/att/e80/685482.b84beb.pdf)) — 15. 2. 2018, uznesenie, citovaná pasáž
   > „Nejde teda len o vydanie opatrenia, ktorým súd organizačno-technicky upraví spôsob výkonu rozhodnutia tak, že ho vlastne nevykoná (§ 10 ods. 19 Tr. por.). Takéto opatrenie by ani nebolo spôsobilé privodiť zastavenie konania, keďže v prípade uloženého peňažného trestu ide podľa § 13 ods. 6 zákona č. 183/2011 Z. z. o súdnu pohľadávku a jej správcom je Justičná pokladnica, ktorá nútený výkon rozhodnutia môže zastaviť len zo zákonných dôvodov“
   >
   > „Na podklade týchto úvah dospel sťažnostný súd k záveru, že napadnuté uznesenie je nezákonné, a preto ho podľa § 194 ods. 1 písm. a) Tr. por. zrušil a sám vo veci rozhodol tak, že podľa § 14 ods. 2 zákona č. 183/2011 Z. z. sa krajským súdom uložený peňažný trest nevykoná.“
